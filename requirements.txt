@@ -1,0 +1,6 @@
+# Gerador da base fictícia
+numpy>=2.0
+pandas>=2.2
+# Testes (opcional): validação das consultas num PostgreSQL local
+psycopg[binary]>=3.1
+sqlglot==30.36.0
