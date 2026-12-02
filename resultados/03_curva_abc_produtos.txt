@@ -1,0 +1,30 @@
+ posicao  produto                     descricao                grupo quantidade faturamento participacao_pct acumulado_pct classe_abc
+       1 PRD00002        ROTEADOR WIFI 6 AX1500 EQUIPAMENTOS DE REDE  1888.0000   608827.55            21.71         21.71          A
+       2 PRD00019                NOBREAK 1200VA   ENERGIA E PROTECAO   456.0000   334569.76            11.93         33.64          A
+       3 PRD00012       CABO DROP FIBRA 1FO 1KM   CABOS E CONECTORES   827.0000   283882.33            10.12         43.77          A
+       4 PRD00008             OLT GPON 8 PORTAS EQUIPAMENTOS DE REDE    28.0000   245407.04             8.75         52.52          A
+       5 PRD00013    CONECTOR RJ45 CAT6 PCT 100   CABOS E CONECTORES  2734.0000   240842.66             8.59         61.11          A
+       6 PRD00026       ALICATE DE CRIMPAR RJ45           ACESSORIOS  2669.0000   182134.23             6.50         67.60          A
+       7 PRD00009             RADIO ENLACE 5GHZ EQUIPAMENTOS DE REDE   230.0000   155358.81             5.54         73.14          A
+       8 PRD00007             ACCESS POINT TETO EQUIPAMENTOS DE REDE   235.0000   105374.16             3.76         76.90          A
+       9 PRD00011 CABO DE REDE CAT5E CAIXA 305M   CABOS E CONECTORES   230.0000    96506.87             3.44         80.34          A
+      10 PRD00024                RACK PAREDE 5U           ACESSORIOS   293.0000    82956.50             2.96         83.30          B
+      11 PRD00018        CAIXA DE EMENDA OPTICA   CABOS E CONECTORES   709.0000    81547.61             2.91         86.21          B
+      12 PRD00001       ROTEADOR WIFI DUAL BAND EQUIPAMENTOS DE REDE   388.0000    72179.14             2.57         88.78          B
+      13 PRD00005       SWITCH 8 PORTAS GIGABIT EQUIPAMENTOS DE REDE   482.0000    71162.30             2.54         91.32          B
+      14 PRD00004       ONU GPON WIFI DUAL BAND EQUIPAMENTOS DE REDE   155.0000    36714.71             1.31         92.63          B
+      15 PRD00006  SWITCH 24 PORTAS GERENCIAVEL EQUIPAMENTOS DE REDE    29.0000    36612.96             1.31         93.94          B
+      16 PRD00020                 NOBREAK 600VA   ENERGIA E PROTECAO    71.0000    28876.26             1.03         94.97          B
+      17 PRD00003              ONU GPON 1 PORTA EQUIPAMENTOS DE REDE   225.0000    26180.45             0.93         95.90          B
+      18 PRD00021                 FONTE POE 24V   ENERGIA E PROTECAO   712.0000    21024.19             0.75         96.65          C
+      19 PRD00022         DPS PROTETOR DE SURTO   ENERGIA E PROTECAO   388.0000    20714.48             0.74         97.39          C
+      20 PRD00017           SPLITTER OPTICO 1X8   CABOS E CONECTORES   380.0000    16440.60             0.59         97.97          C
+      21 PRD00016       CORDAO OPTICO SC APC 3M   CABOS E CONECTORES  1641.0000    15831.43             0.56         98.54          C
+      22 PRD00014        CONECTOR SC APC PCT 10   CABOS E CONECTORES   385.0000    14947.69             0.53         99.07          C
+      23 PRD00010  CABO DE REDE CAT6 CAIXA 305M   CABOS E CONECTORES    13.0000     8738.60             0.31         99.38          C
+      24 PRD00027      TESTADOR DE CABO DE REDE           ACESSORIOS   167.0000     8129.15             0.29         99.67          C
+      25 PRD00028     ABRACADEIRA NYLON PCT 100           ACESSORIOS   374.0000     5435.44             0.19         99.87          C
+      26 PRD00023               BATERIA 12V 7AH   ENERGIA E PROTECAO    29.0000     2901.85             0.10         99.97          C
+      27 PRD00025       ORGANIZADOR DE CABOS 1U           ACESSORIOS    22.0000      763.91             0.03        100.00          C
+      28 PRD00015          PATCH CORD CAT6 1,5M   CABOS E CONECTORES     3.0000       37.12             0.00        100.00          C
+(28 linhas)

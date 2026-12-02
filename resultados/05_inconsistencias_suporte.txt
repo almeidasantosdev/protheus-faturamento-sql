@@ -1,0 +1,5 @@
+                         ocorrencia filial documento serie  emissao valor_cabecalho valor_itens
+ITENS ATIVOS COM CABECALHO EXCLUIDO     01 000000025   1   20240120       2001.7000     2001.70
+VALOR CABECALHO DIFERENTE DOS ITENS     01 000000007   1   20240104      15182.6400    15032.64
+VALOR CABECALHO DIFERENTE DOS ITENS     01 000000164   1   20240501       9447.1500     9297.15
+(3 linhas)

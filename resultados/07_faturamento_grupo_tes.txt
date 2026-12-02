@@ -1,0 +1,6 @@
+               grupo   faturado faturado_dentro_uf faturado_fora_uf bonificado participacao_pct
+EQUIPAMENTOS DE REDE 1357817.12         1168769.89        189047.23   17433.72             48.4
+  CABOS E CONECTORES  758774.91          622978.72        135796.19   23067.34             27.1
+  ENERGIA E PROTECAO  408086.54          369238.57         38847.97    8229.97             14.6
+          ACESSORIOS  279419.23          245297.32         34121.91   12001.76             10.0
+(4 linhas)

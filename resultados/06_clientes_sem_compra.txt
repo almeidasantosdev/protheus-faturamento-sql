@@ -1,0 +1,23 @@
+codigo loja                      cliente      municipio uf ultima_compra  dias_sem_compra  qtd_notas valor_historico
+000009   01    CLINICA FICTICIO 009 LTDA CAMPINA GRANDE PB    2025-09-30             92.0       15.0        45979.17
+000023   01          ESCOLA FICTICIO 023        MOSSORO RN    2025-09-18            104.0       13.0        43515.81
+000075   01     ESCOLA FICTICIO 075 LTDA CAMPINA GRANDE PB    2025-08-29            124.0       11.0        30622.39
+000057   01   PROVEDOR FICTICIO 057 LTDA    JOAO PESSOA PB    2025-09-27             95.0        4.0        26479.27
+000014   01    OFICINA FICTICIO 014 LTDA        CARUARU PE    2025-07-30            154.0        2.0        18933.90
+000056   01 ESCRITORIO FICTICIO 056 LTDA        CARUARU PE    2025-08-08            145.0        6.0        17479.12
+000007   01    CLINICA FICTICIO 007 LTDA         RECIFE PE    2025-09-08            114.0        3.0        15223.55
+000015   01 CONDOMINIO FICTICIO 015 LTDA    JOAO PESSOA PB    2025-05-20            225.0        3.0        13616.01
+000042   01         PADARIA FICTICIO 042        CARUARU PE    2025-08-02            151.0        7.0        12085.37
+000063   01    OFICINA FICTICIO 063 LTDA          SOUSA PB    2025-04-16            259.0        4.0        10492.06
+000055   01    OFICINA FICTICIO 055 LTDA         RECIFE PE    2025-09-30             92.0        3.0         9615.21
+000006   01   FARMACIA FICTICIO 006 LTDA        MOSSORO RN    2025-08-29            124.0        4.0         8838.25
+000034   01    CLINICA FICTICIO 034 LTDA    JOAO PESSOA PB    2025-09-19            103.0        3.0         6676.33
+000022   01 MERCADINHO FICTICIO 022 LTDA    JOAO PESSOA PB    2025-04-28            247.0        2.0         6062.04
+000041   01    CLINICA FICTICIO 041 LTDA    JOAO PESSOA PB    2025-02-20            314.0        2.0         4038.75
+000059   01          ESCOLA FICTICIO 059 CAMPINA GRANDE PB    2025-01-14            351.0        1.0         3207.10
+000049   01 ESCRITORIO FICTICIO 049 LTDA         RECIFE PE    2024-12-17            379.0        1.0          997.25
+000053   01    OFICINA FICTICIO 053 LTDA        CARUARU PE    2025-04-28            247.0        3.0          996.57
+000032   01      CONDOMINIO FICTICIO 032        MOSSORO RN    2025-08-11            142.0        2.0          674.72
+000030   01    CLINICA FICTICIO 030 LTDA         RECIFE PE    2024-11-01            425.0        1.0          174.38
+000001   01    PADARIA FICTICIO 001 LTDA         RECIFE PE          None              NaN        NaN            None
+(21 linhas)
